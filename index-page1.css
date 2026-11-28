@@ -789,6 +789,11 @@ body {
     100% { transform: rotate(360deg); }
 }
 
+@keyframes journeyIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
 @media (max-width: 1024px) {
     .three-scene-wrapper {
         flex-direction: column;
@@ -826,6 +831,11 @@ body {
     .model-card-description {
         display: none;
     }
+
+    .experience-timeline {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 1.5rem;
+    }
 }
 
 @media (max-width: 640px) {
@@ -861,4 +871,212 @@ body {
     .model-info {
         max-width: 100%;
     }
+
+    .journey-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-top: 1.75rem;
+    }
+
+    .journey-card,
+    .journey-profile,
+    .journey-experience {
+        grid-column: 1;
+        padding: 1.25rem;
+    }
+
+    .journey-heading {
+        font-size: 1rem;
+    }
+
+    .cv-list li {
+        grid-template-columns: 88px 1fr;
+        gap: 0.75rem;
+    }
+
+    .experience-timeline,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-timeline {
+        gap: 1.25rem;
+    }
+
+    .language-list li {
+        align-items: start;
+    }
+}
+
+.journey-section {
+    min-height: auto;
+}
+
+.journey-grid {
+    width: min(1180px, 100%);
+    margin: 2.5rem auto 0;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1.25rem;
+}
+
+.journey-card {
+    grid-column: span 6;
+    min-width: 0;
+    background: rgba(26, 26, 46, 0.82);
+    border: 1px solid rgba(0, 242, 254, 0.16);
+    border-radius: 14px;
+    padding: 1.5rem;
+}
+
+.journey-profile,
+.journey-experience {
+    grid-column: span 12;
+}
+
+.journey-heading {
+    font-family: var(--font-header);
+    color: white;
+    font-size: 1.15rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid rgba(0, 242, 254, 0.16);
+}
+
+.journey-profile p {
+    max-width: 980px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+    font-size: 0.98rem;
+}
+
+.journey-profile p + p {
+    margin-top: 0.75rem;
+}
+
+.cv-list,
+.language-list,
+.experience-timeline ul {
+    list-style: none;
+}
+
+.cv-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.cv-list li {
+    display: grid;
+    grid-template-columns: 105px 1fr;
+    gap: 1rem;
+    align-items: start;
+}
+
+.cv-year {
+    display: inline-block;
+    color: var(--accent-glow);
+    font-family: var(--font-header);
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+}
+
+.cv-list div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.cv-list strong {
+    color: white;
+    font-size: 0.92rem;
+}
+
+.cv-list div span {
+    color: var(--text-secondary);
+    line-height: 1.5;
+    font-size: 0.85rem;
+}
+
+.experience-timeline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.experience-year {
+    border-left: 2px solid rgba(0, 242, 254, 0.32);
+    padding-left: 1rem;
+}
+
+.experience-year ul {
+    display: grid;
+    gap: 0.55rem;
+    margin-top: 0.65rem;
+}
+
+.experience-year li {
+    color: var(--text-secondary);
+    line-height: 1.5;
+    font-size: 0.86rem;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.skill-category h4 {
+    color: var(--text-primary);
+    font-size: 0.82rem;
+    margin-bottom: 0.65rem;
+}
+
+.skill-tags,
+.interests-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skill-tags span,
+.interests-list span {
+    border: 1px solid rgba(0, 242, 254, 0.24);
+    background: rgba(0, 242, 254, 0.055);
+    color: var(--text-primary);
+    border-radius: 999px;
+    padding: 0.42rem 0.7rem;
+    font-size: 0.78rem;
+    line-height: 1;
+}
+
+.language-list {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.language-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid rgba(160, 160, 192, 0.12);
+}
+
+.language-list li:last-child {
+    border-bottom: 0;
+}
+
+.language-list strong {
+    color: white;
+    font-size: 0.88rem;
+}
+
+.language-list span {
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    text-align: right;
 }
