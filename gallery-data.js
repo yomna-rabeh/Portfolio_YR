@@ -5,13 +5,13 @@ export const designWorks = [
     { id: 4, category: 'artwork', title: 'My personal Business Card', image: 'design_images/busines card yomna_v1.png', description: 'Clean business card layout' },
     { id: 5, category: 'posts', title: 'Campfire Poster', image: 'design_images/campfire.png', description: 'Minimal logo design with warm tones' },
     { id: 6, category: 'artwork', title: 'Dynamic poster', image: 'design_images/competence_digital_dynamique_cf.jpg', description: 'Dynamic digital campaign graphic' },
-    { id: 7, category: 'artwork', title: 'Static Poster', image: 'design_images/competence_digital_statique_cf.jpg', description: 'Static brand campaign visual' },
+   // { id: 7, category: 'artwork', title: 'Static Poster', image: 'design_images/competence_digital_statique_cf.jpg', description: 'Static brand campaign visual' },
     { id: 8, category: 'posts', title: 'A Webinar Poster', image: 'design_images/consilium.jpg', description: 'Elegant brand concept with rich typography' },
     { id: 9, category: 'artwork', title: 'Dadaistic Poster', image: 'design_images/dadaisme.jpg', description: 'Artistic design inspired by surreal visuals' },
     { id: 10, category: 'logos', title: 'Eljem Site Illustration', image: 'design_images/eljem.png', description: 'Vibrant promotional social media post' },
     { id: 11, category: 'posts', title: 'An Entrepreunership webinar poster', image: 'design_images/forum entre.jpg', description: 'Event promotion design with strong layout' },
     { id: 12, category: 'posts', title: 'Debating and public speaking workshop poster', image: 'design_images/F_debatC.jpg', description: 'Discussion event poster design' },
-    { id: 13, category: 'artwork', title: 'Geizah site Artwork poster', image: 'design_images/geizah.jpg', description: 'Cultural artwork project with atmospheric styling' },
+    //{ id: 13, category: 'artwork', title: 'Geizah site Artwork poster', image: 'design_images/geizah.jpg', description: 'Cultural artwork project with atmospheric styling' },
     { id: 14, category: 'posts', title: 'Limitless webinar poster', image: 'design_images/limitless.png', description: 'Bold logo concept for modern brands' },
     { id: 15, category: 'logos', title: 'Maison De Marbre - A Business Logo', image: 'design_images/maison de marbre.png', description: 'Luxury artwork concept with marble textures' },
     { id: 16, category: 'artwork', title: 'Matte Painting', image: 'design_images/matte painting.png', description: 'Styled visual concept for artistic artwork' },
@@ -125,6 +125,14 @@ export const modelsList = [
         description: 'a Keychain of the JCI Belvederemascot.',
         thumbnail: 'images/belvi.png',
         model: 'models/belviii.glb',
+        category: 'Character'
+    },
+    {
+        id: 'oppa',
+        title: 'Oppa',
+        description: 'O\'ppa mascot (O\'ppa is a chocolate drink powder)',
+        thumbnail: 'images/oppa.png',
+        model: 'models/oppa_final version.glb',
         category: 'Character'
     }
 ];
